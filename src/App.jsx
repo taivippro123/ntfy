@@ -20,7 +20,7 @@ function App() {
         },
         body: JSON.stringify({
           topic: "taivippro123",
-          title: "Lời nhắc",
+          title: "Thông báo",
           message: message,
           priority: 4,
           tags: ["bell"],
